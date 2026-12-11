@@ -1,0 +1,199 @@
+run dir: runs\nodule3d_s28_w32
+train: (1158, 1, 28, 28, 28) malignant 295/1158 (25.5%)
+val: (165, 1, 28, 28, 28) malignant 42/165 (25.5%)
+test: (310, 1, 28, 28, 28) malignant 64/310 (20.6%)
+params: 2.07M
+[seed 0] ep 001 loss 1.042 valAUC 0.560 valAP 0.345 lr 6.85e-04 206s *
+[seed 0] ep 002 loss 1.001 valAUC 0.687 valAP 0.492 lr 1.35e-03 232s *
+[seed 0] ep 003 loss 0.940 valAUC 0.774 valAP 0.618 lr 2.00e-03 234s *
+[seed 0] ep 004 loss 0.905 valAUC 0.797 valAP 0.684 lr 2.00e-03 228s *
+[seed 0] ep 005 loss 0.926 valAUC 0.788 valAP 0.646 lr 2.00e-03 230s
+[seed 0] ep 006 loss 0.891 valAUC 0.789 valAP 0.654 lr 1.99e-03 203s
+[seed 0] ep 007 loss 0.871 valAUC 0.812 valAP 0.718 lr 1.99e-03 229s *
+[seed 0] ep 008 loss 0.881 valAUC 0.809 valAP 0.679 lr 1.98e-03 227s
+[seed 0] ep 009 loss 0.854 valAUC 0.804 valAP 0.692 lr 1.97e-03 226s
+[seed 0] ep 010 loss 0.814 valAUC 0.826 valAP 0.734 lr 1.96e-03 227s *
+[seed 0] ep 011 loss 0.849 valAUC 0.829 valAP 0.739 lr 1.95e-03 230s *
+[seed 0] ep 012 loss 0.815 valAUC 0.820 valAP 0.732 lr 1.93e-03 230s
+[seed 0] ep 013 loss 0.814 valAUC 0.828 valAP 0.743 lr 1.92e-03 230s
+[seed 0] ep 014 loss 0.828 valAUC 0.838 valAP 0.763 lr 1.90e-03 193s *
+[seed 0] ep 015 loss 0.797 valAUC 0.833 valAP 0.750 lr 1.88e-03 193s
+[seed 0] ep 016 loss 0.799 valAUC 0.846 valAP 0.767 lr 1.86e-03 211s *
+[seed 0] ep 017 loss 0.788 valAUC 0.853 valAP 0.772 lr 1.84e-03 133s *
+[seed 0] ep 018 loss 0.780 valAUC 0.857 valAP 0.774 lr 1.82e-03 133s *
+[seed 0] ep 019 loss 0.781 valAUC 0.856 valAP 0.773 lr 1.79e-03 133s
+[seed 0] ep 020 loss 0.794 valAUC 0.861 valAP 0.780 lr 1.77e-03 133s *
+[seed 0] ep 021 loss 0.754 valAUC 0.861 valAP 0.774 lr 1.74e-03 135s
+[seed 0] ep 022 loss 0.757 valAUC 0.865 valAP 0.780 lr 1.71e-03 133s *
+[seed 0] ep 023 loss 0.753 valAUC 0.868 valAP 0.785 lr 1.69e-03 134s *
+[seed 0] ep 024 loss 0.741 valAUC 0.872 valAP 0.792 lr 1.65e-03 132s *
+[seed 0] ep 025 loss 0.741 valAUC 0.877 valAP 0.797 lr 1.62e-03 133s *
+[seed 0] ep 026 loss 0.715 valAUC 0.879 valAP 0.800 lr 1.59e-03 133s *
+[seed 0] ep 027 loss 0.737 valAUC 0.872 valAP 0.790 lr 1.56e-03 132s
+[seed 0] ep 028 loss 0.705 valAUC 0.877 valAP 0.796 lr 1.52e-03 133s
+[seed 0] ep 029 loss 0.715 valAUC 0.879 valAP 0.799 lr 1.49e-03 132s
+[seed 0] ep 030 loss 0.725 valAUC 0.874 valAP 0.790 lr 1.45e-03 133s
+[seed 0] ep 031 loss 0.715 valAUC 0.874 valAP 0.791 lr 1.42e-03 132s
+[seed 0] ep 032 loss 0.731 valAUC 0.879 valAP 0.796 lr 1.38e-03 133s
+[seed 0] ep 033 loss 0.713 valAUC 0.882 valAP 0.798 lr 1.34e-03 132s *
+[seed 0] ep 034 loss 0.699 valAUC 0.883 valAP 0.803 lr 1.30e-03 132s *
+[seed 0] ep 035 loss 0.695 valAUC 0.876 valAP 0.795 lr 1.26e-03 176s
+[seed 0] ep 036 loss 0.704 valAUC 0.883 valAP 0.798 lr 1.22e-03 184s *
+[seed 0] ep 037 loss 0.695 valAUC 0.879 valAP 0.790 lr 1.18e-03 183s
+[seed 0] ep 038 loss 0.693 valAUC 0.878 valAP 0.789 lr 1.14e-03 184s
+[seed 0] ep 039 loss 0.692 valAUC 0.877 valAP 0.792 lr 1.10e-03 185s
+[seed 0] ep 040 loss 0.681 valAUC 0.877 valAP 0.791 lr 1.06e-03 184s
+[seed 0] ep 041 loss 0.692 valAUC 0.876 valAP 0.792 lr 1.02e-03 184s
+[seed 0] ep 042 loss 0.691 valAUC 0.877 valAP 0.795 lr 9.80e-04 184s
+[seed 0] ep 043 loss 0.675 valAUC 0.875 valAP 0.788 lr 9.39e-04 185s
+[seed 0] ep 044 loss 0.684 valAUC 0.878 valAP 0.795 lr 8.98e-04 184s
+[seed 0] ep 045 loss 0.657 valAUC 0.877 valAP 0.797 lr 8.58e-04 183s
+[seed 0] ep 046 loss 0.678 valAUC 0.876 valAP 0.795 lr 8.17e-04 185s
+[seed 0] ep 047 loss 0.695 valAUC 0.877 valAP 0.798 lr 7.77e-04 184s
+[seed 0] ep 048 loss 0.673 valAUC 0.876 valAP 0.797 lr 7.38e-04 184s
+[seed 0] ep 049 loss 0.671 valAUC 0.877 valAP 0.798 lr 6.99e-04 184s
+[seed 0] ep 050 loss 0.653 valAUC 0.876 valAP 0.800 lr 6.60e-04 184s
+[seed 0] ep 051 loss 0.664 valAUC 0.874 valAP 0.800 lr 6.22e-04 185s
+[seed 0] ep 052 loss 0.643 valAUC 0.873 valAP 0.799 lr 5.85e-04 184s
+[seed 0] ep 053 loss 0.692 valAUC 0.874 valAP 0.802 lr 5.48e-04 184s
+[seed 0] ep 054 loss 0.652 valAUC 0.875 valAP 0.802 lr 5.12e-04 182s
+[seed 0] ep 055 loss 0.649 valAUC 0.876 valAP 0.803 lr 4.77e-04 185s
+[seed 0] ep 056 loss 0.647 valAUC 0.876 valAP 0.802 lr 4.42e-04 184s
+[seed 0] early stop (no val gain for 20 epochs)
+[seed 0] TEST  AUC 0.914 [0.878, 0.946]  AUPRC 0.751  sens@90spec 0.781  sens/spec@valthr 0.828/0.825  ECE 0.128
+[seed 1] ep 001 loss 1.049 valAUC 0.682 valAP 0.442 lr 6.85e-04 184s *
+[seed 1] ep 002 loss 0.990 valAUC 0.731 valAP 0.497 lr 1.35e-03 184s *
+[seed 1] ep 003 loss 0.948 valAUC 0.755 valAP 0.604 lr 2.00e-03 183s *
+[seed 1] ep 004 loss 0.973 valAUC 0.765 valAP 0.589 lr 2.00e-03 183s *
+[seed 1] ep 005 loss 0.934 valAUC 0.805 valAP 0.670 lr 2.00e-03 183s *
+[seed 1] ep 006 loss 0.906 valAUC 0.777 valAP 0.583 lr 1.99e-03 183s
+[seed 1] ep 007 loss 0.890 valAUC 0.803 valAP 0.669 lr 1.99e-03 183s
+[seed 1] ep 008 loss 0.894 valAUC 0.798 valAP 0.635 lr 1.98e-03 182s
+[seed 1] ep 009 loss 0.868 valAUC 0.819 valAP 0.688 lr 1.97e-03 183s *
+[seed 1] ep 010 loss 0.846 valAUC 0.834 valAP 0.732 lr 1.96e-03 182s *
+[seed 1] ep 011 loss 0.844 valAUC 0.841 valAP 0.746 lr 1.95e-03 183s *
+[seed 1] ep 012 loss 0.834 valAUC 0.845 valAP 0.756 lr 1.93e-03 183s *
+[seed 1] ep 013 loss 0.829 valAUC 0.849 valAP 0.761 lr 1.92e-03 183s *
+[seed 1] ep 014 loss 0.837 valAUC 0.868 valAP 0.785 lr 1.90e-03 183s *
+[seed 1] ep 015 loss 0.788 valAUC 0.854 valAP 0.770 lr 1.88e-03 184s
+[seed 1] ep 016 loss 0.795 valAUC 0.859 valAP 0.778 lr 1.86e-03 184s
+[seed 1] ep 017 loss 0.816 valAUC 0.860 valAP 0.776 lr 1.84e-03 184s
+[seed 1] ep 018 loss 0.790 valAUC 0.859 valAP 0.777 lr 1.82e-03 183s
+[seed 1] ep 019 loss 0.782 valAUC 0.865 valAP 0.777 lr 1.79e-03 184s
+[seed 1] ep 020 loss 0.778 valAUC 0.866 valAP 0.780 lr 1.77e-03 184s
+[seed 1] ep 021 loss 0.776 valAUC 0.863 valAP 0.777 lr 1.74e-03 183s
+[seed 1] ep 022 loss 0.777 valAUC 0.864 valAP 0.778 lr 1.71e-03 183s
+[seed 1] ep 023 loss 0.761 valAUC 0.869 valAP 0.789 lr 1.69e-03 185s *
+[seed 1] ep 024 loss 0.768 valAUC 0.877 valAP 0.797 lr 1.65e-03 183s *
+[seed 1] ep 025 loss 0.769 valAUC 0.871 valAP 0.786 lr 1.62e-03 184s
+[seed 1] ep 026 loss 0.770 valAUC 0.879 valAP 0.799 lr 1.59e-03 184s *
+[seed 1] ep 027 loss 0.757 valAUC 0.876 valAP 0.798 lr 1.56e-03 184s
+[seed 1] ep 028 loss 0.738 valAUC 0.878 valAP 0.795 lr 1.52e-03 183s
+[seed 1] ep 029 loss 0.724 valAUC 0.879 valAP 0.796 lr 1.49e-03 183s *
+[seed 1] ep 030 loss 0.751 valAUC 0.875 valAP 0.789 lr 1.45e-03 184s
+[seed 1] ep 031 loss 0.747 valAUC 0.874 valAP 0.789 lr 1.42e-03 184s
+[seed 1] ep 032 loss 0.699 valAUC 0.877 valAP 0.794 lr 1.38e-03 183s
+[seed 1] ep 033 loss 0.723 valAUC 0.877 valAP 0.795 lr 1.34e-03 184s
+[seed 1] ep 034 loss 0.730 valAUC 0.877 valAP 0.792 lr 1.30e-03 183s
+[seed 1] ep 035 loss 0.710 valAUC 0.880 valAP 0.792 lr 1.26e-03 184s *
+[seed 1] ep 036 loss 0.713 valAUC 0.877 valAP 0.794 lr 1.22e-03 184s
+[seed 1] ep 037 loss 0.722 valAUC 0.874 valAP 0.791 lr 1.18e-03 184s
+[seed 1] ep 038 loss 0.713 valAUC 0.873 valAP 0.790 lr 1.14e-03 184s
+[seed 1] ep 039 loss 0.705 valAUC 0.871 valAP 0.791 lr 1.10e-03 184s
+[seed 1] ep 040 loss 0.692 valAUC 0.875 valAP 0.794 lr 1.06e-03 184s
+[seed 1] ep 041 loss 0.704 valAUC 0.876 valAP 0.794 lr 1.02e-03 184s
+[seed 1] ep 042 loss 0.688 valAUC 0.876 valAP 0.794 lr 9.80e-04 183s
+[seed 1] ep 043 loss 0.701 valAUC 0.876 valAP 0.796 lr 9.39e-04 184s
+[seed 1] ep 044 loss 0.674 valAUC 0.877 valAP 0.798 lr 8.98e-04 184s
+[seed 1] ep 045 loss 0.678 valAUC 0.875 valAP 0.796 lr 8.58e-04 184s
+[seed 1] ep 046 loss 0.680 valAUC 0.878 valAP 0.799 lr 8.17e-04 184s
+[seed 1] ep 047 loss 0.673 valAUC 0.877 valAP 0.796 lr 7.77e-04 184s
+[seed 1] ep 048 loss 0.680 valAUC 0.877 valAP 0.797 lr 7.38e-04 184s
+[seed 1] ep 049 loss 0.667 valAUC 0.877 valAP 0.797 lr 6.99e-04 183s
+[seed 1] ep 050 loss 0.660 valAUC 0.878 valAP 0.798 lr 6.60e-04 184s
+[seed 1] ep 051 loss 0.656 valAUC 0.875 valAP 0.794 lr 6.22e-04 185s
+[seed 1] ep 052 loss 0.668 valAUC 0.874 valAP 0.792 lr 5.85e-04 183s
+[seed 1] ep 053 loss 0.666 valAUC 0.873 valAP 0.792 lr 5.48e-04 184s
+[seed 1] ep 054 loss 0.647 valAUC 0.873 valAP 0.792 lr 5.12e-04 184s
+[seed 1] ep 055 loss 0.662 valAUC 0.871 valAP 0.791 lr 4.77e-04 183s
+[seed 1] early stop (no val gain for 20 epochs)
+[seed 1] TEST  AUC 0.903 [0.865, 0.940]  AUPRC 0.721  sens@90spec 0.750  sens/spec@valthr 0.828/0.813  ECE 0.150
+[seed 2] ep 001 loss 1.042 valAUC 0.577 valAP 0.350 lr 6.85e-04 184s *
+[seed 2] ep 002 loss 0.997 valAUC 0.709 valAP 0.530 lr 1.35e-03 183s *
+[seed 2] ep 003 loss 0.933 valAUC 0.771 valAP 0.585 lr 2.00e-03 184s *
+[seed 2] ep 004 loss 0.917 valAUC 0.792 valAP 0.648 lr 2.00e-03 184s *
+[seed 2] ep 005 loss 0.889 valAUC 0.801 valAP 0.664 lr 2.00e-03 183s *
+[seed 2] ep 006 loss 0.905 valAUC 0.793 valAP 0.670 lr 1.99e-03 179s
+[seed 2] ep 007 loss 0.845 valAUC 0.812 valAP 0.694 lr 1.99e-03 180s *
+[seed 2] ep 008 loss 0.869 valAUC 0.804 valAP 0.687 lr 1.98e-03 178s
+[seed 2] ep 009 loss 0.872 valAUC 0.830 valAP 0.730 lr 1.97e-03 179s *
+[seed 2] ep 010 loss 0.844 valAUC 0.823 valAP 0.720 lr 1.96e-03 179s
+[seed 2] ep 011 loss 0.824 valAUC 0.841 valAP 0.744 lr 1.95e-03 180s *
+[seed 2] ep 012 loss 0.837 valAUC 0.831 valAP 0.737 lr 1.93e-03 180s
+[seed 2] ep 013 loss 0.818 valAUC 0.836 valAP 0.750 lr 1.92e-03 180s
+[seed 2] ep 014 loss 0.802 valAUC 0.845 valAP 0.764 lr 1.90e-03 180s *
+[seed 2] ep 015 loss 0.814 valAUC 0.852 valAP 0.767 lr 1.88e-03 179s *
+[seed 2] ep 016 loss 0.801 valAUC 0.861 valAP 0.779 lr 1.86e-03 180s *
+[seed 2] ep 017 loss 0.775 valAUC 0.861 valAP 0.773 lr 1.84e-03 178s
+[seed 2] ep 018 loss 0.779 valAUC 0.864 valAP 0.776 lr 1.82e-03 178s *
+[seed 2] ep 019 loss 0.785 valAUC 0.870 valAP 0.780 lr 1.79e-03 180s *
+[seed 2] ep 020 loss 0.764 valAUC 0.873 valAP 0.784 lr 1.77e-03 179s *
+[seed 2] ep 021 loss 0.766 valAUC 0.877 valAP 0.785 lr 1.74e-03 179s *
+[seed 2] ep 022 loss 0.772 valAUC 0.876 valAP 0.785 lr 1.71e-03 179s
+[seed 2] ep 023 loss 0.758 valAUC 0.876 valAP 0.782 lr 1.69e-03 179s
+[seed 2] ep 024 loss 0.742 valAUC 0.874 valAP 0.784 lr 1.65e-03 180s
+[seed 2] ep 025 loss 0.731 valAUC 0.874 valAP 0.782 lr 1.62e-03 180s
+[seed 2] ep 026 loss 0.748 valAUC 0.877 valAP 0.786 lr 1.59e-03 180s
+[seed 2] ep 027 loss 0.732 valAUC 0.877 valAP 0.791 lr 1.56e-03 178s
+[seed 2] ep 028 loss 0.732 valAUC 0.873 valAP 0.785 lr 1.52e-03 178s
+[seed 2] ep 029 loss 0.716 valAUC 0.875 valAP 0.783 lr 1.49e-03 182s
+[seed 2] ep 030 loss 0.730 valAUC 0.873 valAP 0.783 lr 1.45e-03 179s
+[seed 2] ep 031 loss 0.768 valAUC 0.884 valAP 0.790 lr 1.42e-03 179s *
+[seed 2] ep 032 loss 0.737 valAUC 0.885 valAP 0.792 lr 1.38e-03 179s *
+[seed 2] ep 033 loss 0.737 valAUC 0.879 valAP 0.786 lr 1.34e-03 179s
+[seed 2] ep 034 loss 0.727 valAUC 0.878 valAP 0.784 lr 1.30e-03 182s
+[seed 2] ep 035 loss 0.703 valAUC 0.877 valAP 0.782 lr 1.26e-03 181s
+[seed 2] ep 036 loss 0.714 valAUC 0.876 valAP 0.782 lr 1.22e-03 181s
+[seed 2] ep 037 loss 0.700 valAUC 0.875 valAP 0.781 lr 1.18e-03 182s
+[seed 2] ep 038 loss 0.699 valAUC 0.882 valAP 0.790 lr 1.14e-03 180s
+[seed 2] ep 039 loss 0.691 valAUC 0.883 valAP 0.793 lr 1.10e-03 181s
+[seed 2] ep 040 loss 0.691 valAUC 0.883 valAP 0.794 lr 1.06e-03 180s
+[seed 2] ep 041 loss 0.674 valAUC 0.884 valAP 0.796 lr 1.02e-03 181s
+[seed 2] ep 042 loss 0.697 valAUC 0.895 valAP 0.800 lr 9.80e-04 180s *
+[seed 2] ep 043 loss 0.700 valAUC 0.906 valAP 0.808 lr 9.39e-04 179s *
+[seed 2] ep 044 loss 0.679 valAUC 0.907 valAP 0.806 lr 8.98e-04 180s *
+[seed 2] ep 045 loss 0.688 valAUC 0.908 valAP 0.806 lr 8.58e-04 180s *
+[seed 2] ep 046 loss 0.662 valAUC 0.906 valAP 0.802 lr 8.17e-04 180s
+[seed 2] ep 047 loss 0.698 valAUC 0.906 valAP 0.804 lr 7.77e-04 181s
+[seed 2] ep 048 loss 0.671 valAUC 0.903 valAP 0.806 lr 7.38e-04 180s
+[seed 2] ep 049 loss 0.672 valAUC 0.897 valAP 0.799 lr 6.99e-04 182s
+[seed 2] ep 050 loss 0.651 valAUC 0.894 valAP 0.794 lr 6.60e-04 180s
+[seed 2] ep 051 loss 0.672 valAUC 0.890 valAP 0.791 lr 6.22e-04 179s
+[seed 2] ep 052 loss 0.682 valAUC 0.890 valAP 0.794 lr 5.85e-04 181s
+[seed 2] ep 053 loss 0.682 valAUC 0.888 valAP 0.792 lr 5.48e-04 180s
+[seed 2] ep 054 loss 0.667 valAUC 0.886 valAP 0.793 lr 5.12e-04 180s
+[seed 2] ep 055 loss 0.657 valAUC 0.886 valAP 0.792 lr 4.77e-04 180s
+[seed 2] ep 056 loss 0.630 valAUC 0.887 valAP 0.792 lr 4.42e-04 179s
+[seed 2] ep 057 loss 0.655 valAUC 0.886 valAP 0.791 lr 4.09e-04 124s
+[seed 2] ep 058 loss 0.656 valAUC 0.887 valAP 0.792 lr 3.77e-04 119s
+[seed 2] ep 059 loss 0.643 valAUC 0.885 valAP 0.790 lr 3.45e-04 118s
+[seed 2] ep 060 loss 0.636 valAUC 0.885 valAP 0.792 lr 3.15e-04 118s
+[seed 2] ep 061 loss 0.653 valAUC 0.884 valAP 0.792 lr 2.86e-04 122s
+[seed 2] ep 062 loss 0.645 valAUC 0.882 valAP 0.790 lr 2.58e-04 121s
+[seed 2] ep 063 loss 0.656 valAUC 0.881 valAP 0.790 lr 2.31e-04 121s
+[seed 2] ep 064 loss 0.631 valAUC 0.881 valAP 0.789 lr 2.06e-04 121s
+[seed 2] ep 065 loss 0.629 valAUC 0.881 valAP 0.788 lr 1.81e-04 121s
+[seed 2] early stop (no val gain for 20 epochs)
+[seed 2] TEST  AUC 0.925 [0.893, 0.953]  AUPRC 0.767  sens@90spec 0.781  sens/spec@valthr 0.906/0.776  ECE 0.190
+
+=== summary over seeds (test) ===
+            auc: 0.914 +- 0.009
+          auprc: 0.746 +- 0.019
+ sens_at_90spec: 0.771 +- 0.015
+    sensitivity: 0.854 +- 0.037
+    specificity: 0.805 +- 0.021
+            ece: 0.156 +- 0.026
+          brier: 0.118 +- 0.006
+ensemble (3 seeds): AUC 0.917 [0.881, 0.949]  AUPRC 0.749 [0.652, 0.845]
+saved -> runs\nodule3d_s28_w32
+(.venv) PS D:\lung> 
