@@ -1,0 +1,35 @@
+train: n=1158 malignant=295 (25.5%)
+val: n=165 malignant=42 (25.5%)
+test: n=310 malignant=64 (20.6%)
+device: cpu
+ep 01 loss 1.019 trainAUC 0.643 valAUC 0.685 valAP 0.424
+ep 02 loss 0.886 trainAUC 0.748 valAUC 0.757 valAP 0.508
+ep 03 loss 0.815 trainAUC 0.797 valAUC 0.813 valAP 0.710
+ep 04 loss 0.798 trainAUC 0.807 valAUC 0.778 valAP 0.591
+ep 05 loss 0.751 trainAUC 0.833 valAUC 0.845 valAP 0.742
+ep 06 loss 0.733 trainAUC 0.841 valAUC 0.819 valAP 0.723
+ep 07 loss 0.698 trainAUC 0.859 valAUC 0.848 valAP 0.757
+ep 08 loss 0.678 trainAUC 0.871 valAUC 0.855 valAP 0.773
+ep 09 loss 0.655 trainAUC 0.881 valAUC 0.885 valAP 0.817
+ep 10 loss 0.673 trainAUC 0.871 valAUC 0.851 valAP 0.729
+ep 11 loss 0.632 trainAUC 0.888 valAUC 0.850 valAP 0.789
+ep 12 loss 0.620 trainAUC 0.893 valAUC 0.858 valAP 0.761
+ep 13 loss 0.659 trainAUC 0.873 valAUC 0.870 valAP 0.781
+ep 14 loss 0.605 trainAUC 0.897 valAUC 0.855 valAP 0.764
+ep 15 loss 0.616 trainAUC 0.893 valAUC 0.845 valAP 0.762
+ep 16 loss 0.581 trainAUC 0.908 valAUC 0.848 valAP 0.776
+ep 17 loss 0.589 trainAUC 0.908 valAUC 0.865 valAP 0.786
+ep 18 loss 0.570 trainAUC 0.911 valAUC 0.854 valAP 0.785
+ep 19 loss 0.558 trainAUC 0.914 valAUC 0.854 valAP 0.790
+ep 20 loss 0.562 trainAUC 0.913 valAUC 0.861 valAP 0.755
+ep 21 loss 0.551 trainAUC 0.918 valAUC 0.874 valAP 0.768
+ep 22 loss 0.550 trainAUC 0.918 valAUC 0.870 valAP 0.813
+ep 23 loss 0.528 trainAUC 0.925 valAUC 0.868 valAP 0.786
+ep 24 loss 0.559 trainAUC 0.918 valAUC 0.871 valAP 0.778
+ep 25 loss 0.521 trainAUC 0.927 valAUC 0.888 valAP 0.826
+ep 26 loss 0.518 trainAUC 0.925 valAUC 0.884 valAP 0.817
+ep 27 loss 0.476 trainAUC 0.939 valAUC 0.892 valAP 0.811
+ep 28 loss 0.496 trainAUC 0.933 valAUC 0.866 valAP 0.782
+ep 29 loss 0.497 trainAUC 0.935 valAUC 0.867 valAP 0.798
+ep 30 loss 0.479 trainAUC 0.940 valAUC 0.893 valAP 0.826
+TEST (best-val checkpoint): AUC 0.907  AUPRC 0.750
